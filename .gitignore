@@ -1,0 +1,6 @@
+# .env file
+.env
+/db_data
+/venv
+/backups
+.DS_Store
